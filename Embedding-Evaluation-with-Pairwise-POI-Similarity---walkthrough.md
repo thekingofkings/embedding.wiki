@@ -3,3 +3,26 @@
 ## 1 Generate Dynamic Embeddings
 
 * Use `DeepWalk` java class to generate embeddings for three different graphs. In `CrosstimeGraph` set the year of taxi trips to use.
+
+Three types of dynamic embeddings are generated.
+
+1. Dynamic embedding on transition graph. The embedding is stored in `miscs/taxi-deepwalk-tract-nospatial.vec`.
+2. Dynamic embedding on spatial graph. The embedding is stored in `miscs/taxi-deepwalk-tract-onlyspatial.vec`.
+3. Dynamic embedding on two graphs jointly. The embedding is stored in `miscs/taxi-deepwalk-tract-usespatial.vec`.
+
+
+## 2 Generate LINE embedding on independent hourly graph
+
+Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. The `outputEdgeFile` will create OD files in `miscs/taxi-h[hour].od`.
+
+
+## 3 Generate Matrix Factorization results on independent hourly graph
+
+Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. The `outputAdjacencyMatrix` will create OD files in `miscs/taxi-h[hour].matrix`.
+
+
+## 5 Quantitatively Evaluation
+
+Use the function `evalute_by_pairwise_similarity(topk)` in `embeddingEvaluation_tract.py` by calling
+> python embeddingEvaluation_tract.py pairwise-eval
+
