@@ -15,10 +15,14 @@ Three types of dynamic embeddings are generated.
 
 Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. The `outputEdgeFile` will create OD files in `miscs/taxi-h[hour].od`.
 
+Go to the `LINE/linux` project folder, and execute the `train-tract.sh` file. This script will copy `taxi-h*.od` file into current folder, learn the LINE embedding, and copy the results back to `embedding/miscs/` folder, and the embeddings are stored in file `taxi-h*.vec`.
+
 
 ## 3 Generate Matrix Factorization results on independent hourly graph
 
 Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. The `outputAdjacencyMatrix` will create OD files in `miscs/taxi-h[hour].matrix`.
+
+Use `matrixFactorization_tract.py` to learn the matrix factorization representation from `miscs/taxi-h*.matrix` and save as `miscs/nmf-tract.pickle`.
 
 
 ## 5 Quantitatively Evaluation
