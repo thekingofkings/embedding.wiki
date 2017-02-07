@@ -2,7 +2,9 @@
 
 ## 1 Generate Dynamic Embeddings
 
-* Use `DeepWalk` java class to generate embeddings for three different graphs. In `CrosstimeGraph` set the year of taxi trips to use.
+* In `CrosstimeGraph` set the year of taxi trips to use.
+* In `DeepWalk` class, set the correct `layerSize` as 20. Otherwise, issue #7 is encountered.
+* Use `DeepWalk` java class to generate embeddings for three different graphs. 
 
 Three types of dynamic embeddings are generated.
 
