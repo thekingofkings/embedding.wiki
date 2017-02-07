@@ -27,6 +27,13 @@ Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. Th
 Use `matrixFactorization_tract.py` to learn the matrix factorization representation from `miscs/taxi-h*.matrix` and save as `miscs/nmf-tract.pickle`.
 
 
+## 4 Generate LINE embedding on static graph
+
+Use `Tracts::generateEdgeFileForEmbedding()`. Pick year 2013 for experiments. The `outputEdgeFile` will create OD files in `miscs/taxi-all.od`.
+
+Go to the `LINE/linux` project folder, and execute the `train-all.sh` file.
+
+
 ## 5 Quantitatively Evaluation
 
 Use the function `evalute_by_pairwise_similarity(topk)` in `embeddingEvaluation_tract.py` by calling
