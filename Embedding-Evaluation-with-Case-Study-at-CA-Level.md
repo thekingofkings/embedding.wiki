@@ -9,4 +9,6 @@ Use `DeepWalk` java class to generate 2D embedding. Some settings:
 3. Learn embedding at CA level, and *usespatial*.
 
 
-## 2. Run `embeddingCaseStudy_CA.py`
+## 2. Plot case with Python
+
+Run `embeddingCaseStudy_CA.py`
